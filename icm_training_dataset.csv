@@ -1,0 +1,1138 @@
+ICM Number,ICM Description,Category
+,Ramdisk (var) is full,Ramdisk (var) is full
+,Ramdisk (var) is full. Clean up required,Ramdisk (var) is full
+,Ramdisk var is full,Ramdisk (var) is full
+,"Issue: Ramdisk (var) is full. Clean up required.
+
+Work Around:
+
+We can see RAM disk var is occupying 99% of space.
+
+Followed part of the TSG and executed the commands to clean up Ramdisk (var).
+TSG: (Under Construction) ESXi Password wont work Due to Ramdisk (var) is full - Overview
+
+Currently RAM disk var is at 1%",Ramdisk (var) is full
+,"Issue: Ramdisk (var) is full
+
+Mitigation: Followed TSG -->Large nsxaVim.err file causing full ramdisk on the ESXi - Overview",Ramdisk (var) is full
+,"Issue: Ramdisk (var) is full
+
+Mitigation: Followed TSG --> ESXi Password won't work due to Ramdisk (var) is full - Overview
+Large nsxaVim.err file causing full ramdisk on the ESXi - Overview",Ramdisk (var) is full
+,"Issue: Ramdisk var logs full
+Cause: var logs occupied more space
+Mitigation: followed TSG and cleared the var logs",Ramdisk (var) is full
+,"Issue: Ramdisk (var) is full. Clean up required.
+
+Work Around:
+
+We can see RAM disk var is occupying 50% of space.
+
+Followed part of the TSG and executed the commands to clean up Ramdisk (var).
+TSG: (Under Construction) ESXi Password wont work Due to Ramdisk (var) is full - Overview
+
+Currently RAM disk var is at 0%",Ramdisk (var) is full
+,"Issue: Ramdisk (var) is full. Clean up required.
+
+Mitigation:
+Followed below TSG and cleared ramdisk var
+- Large nsxaVim.err file causing full ramdisk on the ESXi - Overview
+Mitigating the IcM",Ramdisk (var) is full
+,"Issue: Ramdisk (var) is full. Clean up required.
+
+Mitigation:
+Cleared var files using the commands provided in TSG.- Large nsxaVim.err file causing full ramdisk on the ESXi - Overview
+Verified the var size using the command: vdf -h
+Var size is reduced.",Ramdisk (var) is full
+,Issue: Ramdisk (var) is full. Clean up required.          Work Around: Verified the ram disk var space which is occupying 100% and follwed the TSG and cleaned up the ram disk var. Now we can see ram disk var is occupying 3% of space.,Ramdisk (var) is full
+,Issue: Ramdisk (var) is full. Clean up required. Work Around: Verified the ram disk var space which is occupying 73% and follwed the TSG and cleaned up the ram disk var. Now we can see ram disk var is occupying 1% of space.,Ramdisk (var) is full
+,"""Issue: Ramdisk (var) is full. Clean up required.
+
+Mitigation:
+Cleared var files using the commands provided in TSG.- Large nsxaVim.err file causing full ramdisk on the ESXi - Overview
+Verified the var size using the command: vdf -h
+Var size is reduced.
+""",Ramdisk (var) is full
+,"Issue: Ramdisk (var) is full on a host.
+Fix: Followed KB to remove var disk size",Ramdisk (var) is full
+,Ramdisk (var) is full. Clean up,Ramdisk (var) is full
+,"Issue: Ramdisk (var) is full. Clean up required.
+
+Mitigation:
+Followed below TSG and cleared ramdisk var
+- Large nsxaVim.err file causing full ramdisk on the ESXi - Overview",Ramdisk (var) is full
+,"Issue: Ramdisk (var) is full. Clean up required.
+
+Work Around:
+Verified the ram disk var space which is occupying 100%
+Filed R2D approval to clean up the ram disk var.
+
+SafeFly (R2D) - Request #42733
+Ran the below commands to clean up the ram disk var. Now we can see ram disk var is occupying 3% of space.
+# /etc/init.d/nsx-opsagent stop
+
+# rm /var/log/nsxaVim.err
+
+# /etc/init.d/nsx-opsagent start
+
+TSG: ESXi Password won't work due to Ramdisk (var) is full - Overview
+
+
+
+Hence mitigating the ICM.",Ramdisk (var) is full
+,"Issue: Ramdisk (var) is full. Clean up required.
+Mitigation:Verified the ram disk var space which is occupying 100%. Filed R2D approval to clean up the ram disk var.",Ramdisk (var) is full
+,ramdisk full - nsx related - cleaned out the directory,Ramdisk (var) is full
+,"Issue: Ram disk var files are full.
+Resolution: By following TSG: Large nsxaVim.err file causing full ramdisk on the ESXi - Overview we cleared 'Var' on esx15-r03 host.
+ Now, var usage is cleared for esx07-r05 host.",Ramdisk (var) is full
+,"Issue: Ramdisk (var) is full. Clean up required.
+
+Cause:
+>> Ramdisk space in ESXi can become fully consumed due to large log files or other temporary data accumulating in directories that are not redirected to persistent storage. This often occurs in the /var directory, which is typically mounted as a ramdisk for performance reasons. This ramdisk is often used by plug-ins and add-on products for ESXi which may fill it up when experiencing unintended problems with log rotation.
+
+Impact of Ramdisk (var) is full:
+>> ESXi hosts may experience performance issues or failures due to a full ramdisk, particularly in the /var directory.
+
+Mitigation:
+>> Verified the ram disk var space which is occupying 99%.
+>> Filed R2D approval to clean up the ram disk var. 
+>> Ran the below commands to clean up the ram disk var. Now we can see ram disk var is occupying 3% of space.# #/etc/init.d/nsx-opsagent stop
+# rm /var/log/nsxaVim.err
+# /etc/init.d/nsx-opsagent start
+>> TSG: Large nsxaVim.err file causing full ramdisk on the ESXi - Overview",Ramdisk (var) is full
+,"Issue: Ramdisk (var) is full. Clean up required.
+ Cause:
+Ramdisk space in ESXi can become fully consumed due to large log files or other temporary data accumulating in directories that are not redirected to persistent storage. 
+This often occurs in the /var directory, which is typically mounted as a Ramdisk for performance reasons. 
+This Ramdisk is often used by plug-ins and add-on products for ESXi which may fill it up when experiencing unintended problems with log rotation.
+Impact of Ramdisk (var) is full:
+ESXi hosts may experience performance issues or failures due to a full Ramdisk, particularly in the /var directory.
+ Mitigation:
+Verified the ram disk var space which is occupying 99%.
+Filed R2D approval to clean up the ram disk var.
+Ran the below commands to clean up the ram disk var. Now we can see ram disk var is occupying 46% of space.
+Stop nsx-opsagent service:
+# /etc/init.d/nsx-opsagent stop
+Delete the file /var/log/nsxaVim.err:
+# rm /var/log/nsxaVim.err
+Start opsagent: 
+# /etc/init.d/nsx-opsagent start
+KB: Large nsxaVim.err file causing full ramdisk on the ESXi",Ramdisk (var) is full
+,"Issue:Ramdisk(var) is full
+Resolve:executed tsg-ESXi Password won't work due to Ramdisk (var) is full - Overview to fix",Ramdisk (var) is full
+,"Issue: Ramdisk(var) is full
+Cause:Ramdisk on the ESXi host may become saturated due to unexpectedly large file /var/log/nsxaVim.err
+Resolution:https://knowledge.broadcom.com/external/article/323544/large-nsxavimerr-file-causing-full-ramdi.html",Ramdisk (var) is full
+,"Issue: Ram disk (var) is full .
+Mitigation steps:
+followed this TSG and mitigated.
+ESXi Password won't work due to Ramdisk (var) is full - Overview",Ramdisk (var) is full
+,"Issue: Ram disk var files are full.
+Resolution: By following TSG:ESXi Password won't work due to Ramdisk (var) is full - Overview cleared 'Var' on esx07-r16 esxi host.",Ramdisk (var) is full
+,"Issue: Ramdisk(var) is full
+Fix: executed tsg-ESXi Password won't work due to Ramdisk (var) is full - Overview to fix",Ramdisk (var) is full
+,"Issue: Ramdisk (var) is full. Clean up required.
+
+Work Around:
+
+We can see RAM disk var is occupying 99% of space.
+
+Followed part of the TSG and executed the commands to clean up Ramdisk (var).
+TSG: Large nsxaVim.err file causing full ramdisk on the ESXi - Overview
+Currently RAM disk var is at 1%",Ramdisk (var) is full
+,"""Issue: Ramdisk (var) is full. Clean up required.
+Work Around:
+We can see RAM disk var is occupying 96% of space.
+Followed part of the TSG and executed the commands to clean up Ramdisk (var).
+TSG: Large nsxaVim.err file causing full ramdisk on the ESXi - Overview
+Currently RAM disk var usage is at 2%""",Ramdisk (var) is full
+,"""Issue: Ramdisk (var) is full. Clean up required.
+Work Around:
+We can see RAM disk var is occupying 96% of space.
+Followed part of the TSG and executed the commands to clean up Ramdisk (var).
+TSG: Large nsxaVim.err file causing full ramdisk on the ESXi - Overview
+Currently RAM disk var usage is at 0%""",Ramdisk (var) is full
+,"Issue: Ramdisk (var) is full. Clean up required.
+Work Around:
+We can see RAM disk var is occupying 100% of space.
+Followed part of the TSG and executed the commands to clean up Ramdisk (var).
+TSG: Large nsxaVim.err file causing full ramdisk on the ESXi - Overview
+Currently RAM disk var usage is at 1%""""""",Ramdisk (var) is full
+,"Issue: Ramdisk (var) is full. Clean up required.   
+
+Work Around:
+
+We can see RAM disk var is occupying 100% of space.
+
+Followed part of the TSG and executed the commands to clean up Ramdisk (var).
+
+Currently RAM disk var is at 1%",Ramdisk (var) is full
+,"Issue: Ramdisk(var) is full
+Fix: executed tsg-ESXi Password won't work due to Ramdisk (var) is full - Overview to fix",Ramdisk (var) is full
+,"Issue: Ramdisk(var) is full;
+Fix: executed tsg_Esxi password won't work due to Ramdisk(var) is full- overview",Ramdisk (var) is full
+,"Issue: Ramdisk(var) is full.
+Fix: Executed tsg_https://knowledge.broadcom.com/external/article/323544/large-nsxavimerr-file-causing-full-ramdi.html",Ramdisk (var) is full
+,vCenter health below threshold,vCenter health below threshold
+,Issue: vCenter health below threshold.. Fix: stopped and started the monitoring contianers which fixed the issue and got auto mitigated.,vCenter health below threshold
+,vCenter health below threshold in the past 45 minutes,vCenter health below threshold
+,"Issue: vCenter below threshold.
+Cause: vCenter was down during the vCenter upgrade
+Fix: Once vCenter is upgraded ICM is auto mitigated",vCenter health below threshold
+,vCenter below threshold.,vCenter health below threshold
+,"Issue: vCenter below threshold. Work Around: SDDC/Cluster 1 is in fulfilled state and there are no recent orders. No triggered alarms in vCenter, Skyline health looks good.
+Services and VC certificates, DNS health looks good. After restarting the containers monitor status looks healthy.",vCenter health below threshold
+,"Issue: vCenter below threshold.                               Work Around: 
+After restarting the containers monitor status looks healthy.",vCenter health below threshold
+,Issue: vCenter health below threshold,vCenter health below threshold
+,"Issue: vCenter health below threshold
+
+Cause : Its a New SDDC where the order was still ongoing.
+
+Fix :  Auto mitigated as the vcenter appliance was back healthy",vCenter health below threshold
+,Issue: vCenter Health below Threshold                                    Mitigation: Restarted the Monitoring Containers,vCenter health below threshold
+,Issue: vCenter Health below Threshold                                    Mitigation: Stopped and Started the Monitoring Containers,vCenter health below threshold
+,Issue: vCenter health below threshold                                   Mitigation: vCenter was not accessible due to storgae/log at 100% and vpxd services are in stopped state. Restarted the services and cleared the log to get access to vCenter.,vCenter health below threshold
+,"Issue: vCenter Health below Threshold                                    Mitigation: New SDDC deployment, Automitigated.",vCenter health below threshold
+,"Issue:  vCenter health below threshold in the past 45 minutes
+Cause: tnt HealthCheck Container Logs are Timeout
+Mitigation: Stop and Start the Monitoring Containers",vCenter health below threshold
+,"Issue:  vCenter health below threshold in the past 45 minutes 
+Fix: New SDDC order running on.
+Internal Cx
+IcM auto mitagated.",vCenter health below threshold
+,"issue: vCenter health below threshold in the past 45 
+minutes for SddcID
+cause: vpxd is in stopped state
+Mitigate: start the vpxd service",vCenter health below threshold
+,"Issue: vCenter health below threshold
+
+Work Around:
+
+>> While investigation the ICM got Auto mitigated.",vCenter health below threshold
+,"issue:vCenter health below threshold in the past 45 minutes 
+automitigated",vCenter health below threshold
+,vcenter health below threshold in the past 45 minutes,vCenter health below threshold
+,"Issue:Cx unable to access the vCenter and AVS HCX.
+Cause: Broadcom, we identified the host esx15-r18 is repeatedly reporting high CPU usage
+Mitigation:Broadcom was able to re-register the vCenetr on different host which brought back the vCenter up and running",Unable to access vCenter / vCenter down
+,issue:Access to vCenter UI is working intermittently,Unable to access vCenter / vCenter down
+,"Issue: Vcenter inaccessible.
+Fix: Issue auto-resolved, Vcenter Vm migrated to other host by DRS.
+ when we checked, there was a faulty host, and auto host replacement triggered to replace the faulty host.",Unable to access vCenter / vCenter down
+,"""""""Issue:Cx unable to access the vCenter and AVS HCX.
+Cause: Broadcom, we identified the host esx15-r18 is repeatedly reporting high CPU usage
+Mitigation:Broadcom was able to re-register the vCenetr on different host which brought back the vCenter up and running""""""
+Mitigation:Currently there is no production Impact  for this IcM so as per the process we mitigate the IcM
+ 
+for above Query please craate new ICM",Unable to access vCenter / vCenter down
+,"Issue: Unable to reach Vcenter and NSX
+Cx need to advertise specific route and try accessing the mgmt appliances vCenter Server and NSX Manager.",Unable to access vCenter / vCenter down
+,Vcenter down,Unable to access vCenter / vCenter down
+,"Issue:  vCenter is not reachable, Jetstream is not functioning hence DR not possible
+Cause: unknown, involved Broadcom.
+Mitigation:  During the ongoing investigation with Broadcom support, no changes were made from our end. The cx has confirmed that they are now able to access the vCenter, and access was available from our side throughout.
+Based on Broadcom’s recommendation, I have uploaded the vCenter logs and Edge VM logs to the Broadcom SR.",Unable to access vCenter / vCenter down
+,"Issue: Unable to access AVS vCenter.
+Cause: vmware-stsd service is in stopped state caused vCenter server inaccessible.
+Fix: Restarted the vmware-stsd service which made the vCenter accessible.",Unable to access vCenter / vCenter down
+,Issue: vCenter is not accessible                                    Cause: VCSA order got failed which made VC inaccessible.                                                                               Work Around: Followed up with maintenance ops Team to get VC restored.,Unable to access vCenter / vCenter down
+,Issue: vCenter is not accessible                                    Cause: SDDC is in tombstate so no further investigation is required.,Unable to access vCenter / vCenter down
+,"Issue: vCenter is not available and Cluster is in 'Updating' status.
+
+Mitigation:
+>> Found that both SDDC & Clusters are in fulfilled state.
+>> Found that multiple RSW upgrade orders got failed.
+>> we are able to access the vCenter and log in with Administrator and Cloud Admin.
+>> KMS looks healthy and Key providers are in connected state.
+>> Storage log/core/seat partition space are below the threshold.
+>> Everything looks good, and CSS confirms that Customer can be able to login vCenter.",Unable to access vCenter / vCenter down
+,Issue: vcenter is inaccessible.                                             cause:vpxd stopped.                                                                    Fix: started vpxd service,Unable to access vCenter / vCenter down
+,"Issue :  vcenter was down
+
+Cause:  VPXD Service was in stopped state.
+
+Fix: restarting vpxd service fixed the issue.",Unable to access vCenter / vCenter down
+,"Issue :  vcenter was down
+
+Cause:  storage logs and some sevices are stopped
+
+Fix: After clearing the storage logs issue got fixed",Unable to access vCenter / vCenter down
+,"Issue :  vcenter was down
+
+Cause:  OnDemandUpgrade Running 
+
+Fix:   OnDemandUpgrade order is successfull we able to access the vcenter",Unable to access vCenter / vCenter down
+,"Issue: Customer unable to access vCenter.                                Mitigation: We can able to access vCenter using both administrator and cloudadmin credentials. All the vCenter services are running state. The Security-maintenance team DRI's will be working on rescheduling the new maintenance window for SignedCertificateMigration order in the LSI IcM. So currently, with CSS confirmation, the customer's issue has been resolved. They are now able to access the vCenter GUI.",Unable to access vCenter / vCenter down
+,"Issue: vCenter not responding. Mitigation: Added LDAP FQDNs to the /etc/hosts file, restarted services, and regained vCenter access.",Unable to access vCenter / vCenter down
+,Issue:VSAN misconfiguration issue,vSAN Network Misconfiguration Issue
+,vSAN Network misconfiguration issue,vSAN Network Misconfiguration Issue
+,"Issue: vSAN Network Misconfig on Cluster-3
+
+Fixed and Mitigated by Automation",vSAN Network Misconfiguration Issue
+,vsan network Misconfiguration issue,vSAN Network Misconfiguration Issue
+,vsan network misconfiguration issue,vSAN Network Misconfiguration Issue
+,vSAN Network Misconfiguration,vSAN Network Misconfiguration Issue
+,vSAN Network Misconfiguration Issue,vSAN Network Misconfiguration Issue
+,vSAN network misconfiguration,vSAN Network Misconfiguration Issue
+,"Issue: Vsan network misconfiguration
+Cause:Cluster4 in failed state
+Fix:Automitigated after cluster came to building state",vSAN Network Misconfiguration Issue
+,Issue: vSAN Network Misconfiguration issue. Mitigation: There are intermitent vSAN alerts on cluster-2. It got auto-mitigated.,vSAN Network Misconfiguration Issue
+,"Issue: Vsan network misconfiguration.
+Cause: CoreEsxiUpgrade order was in building state.
+Fix: Once upgrade order got fulfilled, ICM got auto mitigated",vSAN Network Misconfiguration Issue
+,"Issue:vSAN Network Misconfiguration Issue
+Automitigated",vSAN Network Misconfiguration Issue
+,vSAN network misconfig issue,vSAN Network Misconfiguration Issue
+,vSAN Object Health Issue,vSAN Object Health Issue
+,vsan object health,vSAN Object Health Issue
+,"Issue: vSAN Object Health Issue.
+
+Cause: Remove donor host initiated by AVS MaintenanceOps team, the order is fulfilled.
+Workaround: Verified the vSAN objects health",vSAN Object Health Issue
+,"Issue:vSAN object health issue. Workaround:
+The SDDC is currently in a fulfilled state.
+Clusters 1, 2, 3, and 4 are in the updating state, while Cluster-5 is in a failed state due to an ESXi upgrade failure.
+We have identified a CRI associated with AVS MaintenanceOps.
+Update from Praneeth:
+Please don’t perform any activity on the below sddc until further notice. The upgrade team has performed many manual changes on this and any operation will jeopardise the environment.",vSAN Object Health Issue
+,"Issue: vSAN Object Health Issue.
+
+Cause: CoreESXIUpgrade order is in building state
+Workaround: Verified the vSAN objects health",vSAN Object Health Issue
+,"Issue: vSAN Object Health Issue.                                      Work Around: Found SDDC is in fulfilled state, Cluster 2 is in failed state and Cluster 1, 3, 4, 5 are in updating state.
+We can see ESXI core upgrade got failed on Cluster 2.
+Since the Cx is Suncorp, upgrade team is performing manual changes on this SDDC.",vSAN Object Health Issue
+,"Issue: vSan object health issue.
+Resolution: Auto mitigated.",vSAN Object Health Issue
+,"Issue :  vSAN Object Health Issue
+
+Cause : Host Removal Order failure
+
+Fix : Host Removal Order was successfull which fixed the LSI",vSAN Object Health Issue
+,"Issue: vSan object health issue.
+Resolution: Issue got automigated.",vSAN Object Health Issue
+,Vsan health object LSI - auomitigated,vSAN Object Health Issue
+,"Issue:SDDC in failed state
+Cause: Host needs replacement connected to faulty Siemon breakout cable esx06-r20.p04
+Mitigation:Replace the faulty host with New host",SDDC in failed state
+,"Issue: SDDC is in Failed state
+Cause: Failed Due to KwUpgrade
+Mitigation: KwUpgrade got fulfilled",SDDC in failed state
+,"Issue: SDDC in failed state
+
+Cause:  Kwupgrade order in failed state
+
+Mitigation: 
+SDDC was in failed state, due to Kwupgrade order was in failed state.
+Found one LSI with SDDC Compute Lifecycle, and the DRI reprocessed the order. 
+once the order got fulfilled, SDDC status also changed to Fulfilled state.",SDDC in failed state
+,"Issue: SDDC  in failed state.
+Cause: Fleet SOC upgrade order failed.
+Fix: worked with customer to migrate the VM's that were not allowing host to enter into maintenance mode. reprocessed the order after customer migrated/powered off the Vm's.
+Order reprocessed successfully.
+@Fabio Galerani  SDDC is in fulfilled state now, so mitigating the ICM.",SDDC in failed state
+,Issue: SDDC is in failed state.                                         Cause: We identified KW upgrade order is in failed state.                                                                                               Work Around: Joined bridge with SDDC Compute life cycle requested for VC access to change IP to KMS FQDN and reprocessed the KW upgrade order which went to fulfilled state.,SDDC in failed state
+,"Issue : SDDC and Cluster are in Failed state.
+
+Cause :  VCSA upgrade failure
+
+Fix : It's a testing on Internal Cx ... so used GA to put the Cluster and SDDC to Fulfilled state...",SDDC in failed state
+,"Issue:- SDDC is in failed state
+Cause:- SDDC is failed due to there is KW_upgrade order
+Fix:-LSI owner reproccessed the order and SDDC went into Fulfilled state",SDDC in failed state
+,"Issue: New SDDC deployment is in failed state
+cause: New SDDC order deployment failures due to updated VMware.PowerCLI version package
+Fix: SDDC Compute Lifecycle has  applied manual mitigation and reprocess the order and the order got fulfilled.",SDDC in failed state
+,"Issue: The SDDC in a failed state.
+Mitigation Steps:
+This was due to the KW upgrade order failed.
+There was an LSI with SDDC compute lifecycle team Incident-647484314 Details - IcM
+RA'd to SDDC compute lifecycle team. 
+SDDC compute team, review of the containers and resumed the KW upgrade order.
+The KW upgrade order was completed successfully
+Both the SDDC and the cluster are now in a fulfilled state.",SDDC in failed state
+,"Issue: Sddc is in failed state.
+Mitigation: 
+Initailly Addhost got failed. 
+Found LSI with AVS Core Control Plane LLCP-RNCP team.
+Work done in LSI Incident-656343073 Details - IcM
+As per the LSI DRI, the Sddc and cluster status are set to fulfilled.
+Now both Sddc and cluster status are fulfilled.
+Suggested customer to try Addhost now.
+Kindly reopen the IcM if any further assistance needed from our end.",SDDC in failed state
+,"Issue : SDDC and Cluster failed state.
+cause:
+NEW SDDC order got failed.
+found an LSI : Incident-654176002 Details - IcM
+Reach out to LSI owner .
+vmnic1 (vmk1) for one of the host is unable to move from StandardSwitch to DVSwitch
+Mitigation step - Triggered ReplaceHost.
+
+Conclusion -
+ReplaceHost failed since NSX is not configured yet. Checked with Conveyor Control Plane team, there is no option to deprovision a host in traditional . We need to ask the customer to teardown the sddc and create a new one.",SDDC in failed state
+,"Issue:AVS is in failed state
+Cause: KW Upgrade order failed.
+Workaround:
+The SDDC is currently in a failed state, while Cluster-1 is in a fulfilled state.
+The KW Upgrade order failed on May 9, 2025, at 7:33:21 PM.
+A force fulfilled was initiated via GA to update the SDDC and Cluster states, it auto triggers the incoming KW upgrade order
+the SDDC moved to an updating state, and Cluster-1 remained fulfilled.
+The KW Upgrade order was eventually fulfilled, the SDDC is in fulfilled state, Cluster-1 is in fulfilled state.",SDDC in failed state
+,New SDDC Deployment order was in failed state,SDDC deployment order failed
+,sddc creation failure,SDDC deployment order failed
+,"Issue: New SDDC Deployment failure
+fix: SDDC belongs to Internal customer as per the
+ process we will transfer IcM to LSI owning team",SDDC deployment order failed
+,"Issue: AVS - New SDDC Deployment  failed
+Cause: Having VIM version issue.
+Fix: SDDC Compute Lifcycle team executed the TSG - TSG: Mitigation for 'InternalVimService50.Wcf' Assembly Load Failure in VMware PowerCLI Jobs - Overview to fix the issue.",SDDC deployment order failed
+,"issue: AVS Deployment Failed
+Cause: Order timed out error due to provisioning storage stuck at 27%.
+
+Fix: :Order failed due to outage on New SDDC deployments confirmed by SDDC Compute life cycle team and they have applied mitagation.
+>>Order pushed to the next steps and order got succeded.",SDDC deployment order failed
+,"Issue:- There is a AVS deployment got failed
+Mitigation:- After the troubleshooting with the multiple teams inform CSS that Cx need to teardown and redeply the SDDC again",SDDC deployment order failed
+,"The AVS SDDC and Cluster deployments initially failed due to insufficient ACI quota, but after the quota was increased and manual steps were taken, the new SDDC order was successfully fulfilled.",SDDC deployment order failed
+,Issue: Cluster 2 was in failed state and one of the hosts in Cluster-1 was down.,AVS Cluster in Failed State
+,Issue: AVS Cluster is in Failed State,AVS Cluster in Failed State
+,"Issue: Cluster is in Failedstate.Mitigation steps:Found an LSI with  AVS Core Control Plane LLCP-RNCP.   Remove host order got failed with order timeout.
+Lsi owner reprocessed the order.
+host is out of vcenter.
+Remove host order got success.sddc and cluster is fulfilled state",AVS Cluster in Failed State
+,Cluster is in failed state due to replace host order failed,AVS Cluster in Failed State
+,"Issue: AVS Cluster creation failed.
+cause: Node move operation timed out, currently set timeout for node move operation is 1 hour and in this instance the job took more than hour resulting in timeout.
+fix: First 50 IPS from esxi mgmt network are pinged from each switch due to which the operation takes lot of time.
+ We need to send the correct allocated host to ip pairs and ping the same during node move job",AVS Cluster in Failed State
+,"Issue : SDDC and Cluster are in Failed state.
+
+Cause :  VCSA upgrade failure
+
+Fix : It's a testing on Internal Cx ... so used GA to put the Cluster and SDDC to Fulfilled state...",AVS Cluster in Failed State
+,"Issue: Cx observed cluster-2 was in failed 
+
+cause: due to esxi upgrade has been running on tnt 27 australieast.p01, we have seen sddc and clusters are in updating/failed state.
+
+mitigation:Found SDDC is in fulfilled state, Cluster 2 is in failed state and Cluster 1, 3, 4, 5 are in updating state.
+
+ Confirmed from the AVS maintenance ops team, upgrade has been sheduled with approval from FTE's 
+Upgrade completed and all the clusters are fulfilled including cluster-2",AVS Cluster in Failed State
+,"Issue: Hosts failing to deploy and cluster is in a failed state
+
+Cause:  There was an OOM issue with conveyor worker which likely contributed to the previous order failure when it was restarted
+
+Mitigation:  There was an OOM issue with conveyor worker which likely contributed to the previous order failure when it was restarted, but on reprocess it has proceeded further without issue.
+> Add host order got completed and 3 hosts added to the VC.",AVS Cluster in Failed State
+,"issue: Downscale timed out - cluster failed
+Waiting for cx to change the storge policy. Once confirmed, kindly reprocess the remove host order",AVS Cluster in Failed State
+,"Issue:  Downscale timed out - cluster failed
+
+Mitigation: informed the CSS that due to vSAN storage issues  whether they will keep the rest of the hosts and only remove 3 hosts instead of 4.",AVS Cluster in Failed State
+,"Issue: Downscale timed out - cluster failed
+Cause:customer has a RAID 6 storage policy applied, which requires 6 hosts.
+Fix: After cx confirmation removed 3 hosts, instead of 4 hosts.",AVS Cluster in Failed State
+,"Issue : SDDC and Cluster failed state.
+cause:
+NEW SDDC order got failed.
+found an LSI : Incident-654176002 Details - IcM
+Reach out to LSI owner .
+vmnic1 (vmk1) for one of the host is unable to move from StandardSwitch to DVSwitch
+Mitigation step - Triggered ReplaceHost.
+
+Conclusion -
+ReplaceHost failed since NSX is not configured yet. Checked with Conveyor Control Plane team, there is no option to deprovision a host in traditional . We need to ask the customer to teardown the sddc and create a new one.",AVS Cluster in Failed State
+,"Issue: Multiple Clusters are in failed state
+Workaround: The incident involves multiple Azure VMware Solution clusters (Cluster-2, Cluster-3, Cluster-4, and Cluster-6) experiencing failures with host removal orders. Several attempts to remove hosts from these clusters have resulted in failed states, with some orders timing out or encountering errors during execution. The SDDC is reported as fulfilled, but the affected clusters remain in a failed state, and some hosts are still visible in vCenter despite completed orders. Additional complications include high vSAN utilization and elevated CPU usage in certain clusters, requiring further monitoring and customer notification.
+Host removal orders for several clusters are repeatedly failing, resulting in clusters remaining in a failed state.
+Worked with AVS Control core Control Plane for host removal order which was getting stuck at maintenance mode task.
+Had to modify the maint_mode.yml task, commented VM info to complete the host removal orders for Clusters-6,4,3,2.
+Order fulfillment was confirmed for clusters, aslo observe & asks CSS to inform CX, regarding the High VSAN usage on cluster-6 and High CPU usage on Cluster-2.
+Script changes were reverted and SDDC along with clusters are now in a fulfilled state.
+Hence mitigating the ICM.",AVS Cluster in Failed State
+,"Issue: Unable to scale up hosts on Cluster-5 & Cluster-6
+Cause: Host validation failed due to incorrect username or password
+Workaround:
+
+SDDC and Clusters 1/2/4 are in a fulfilled state
+Clusters 5/6 were in a failed state due to add host order failure
+Verified updated KV password allows SSH access
+Restarted ACI container for host-validation to pick up new credentials
+Reprocessed orders via GA path by Weronika (Conveyor Control Plane team)
+Order ID: 3d77209c-fb85-4b605-d939bdefb421 → Fulfilled → Hosts added: esx44-r52, esx44-r62, esx44-r95
+Order ID: 97e70822-2464-4b76-b777-3847ef4a5237 → Fulfilled → Hosts added: esx38-r64, esx38-r72, esx38-r76",Cluster Scale up/down failed
+,issue-Customer is unable to scale up the cluster,Cluster Scale up/down failed
+,"Issue: Cluster-2 scale up failed with error ""Cannot modify cluster 'Cluster-2'. Not found in vSphere.""
+
+Cause: customName feature flag was not added
+
+Mitigation: 
+Confirmed SDDC and all the clusters are in fulfilled state
+Reached out to Conveyor Control Plane: Traditional and Fleet and they have Added customName feature flag
+Suggested cx to trigger add host order.
+Add Host order got triggered and is in ""Building"" State.",Cluster Scale up/down failed
+,"Issue: Cluster scaled down - Failed
+
+workaround: Remove host order failed at MM task, Cx need to perform vmotion from their end.",Cluster Scale up/down failed
+,"Customer seeing an error at the time scaledown ""Cannot modify Cluster 2. Not found in vSphere""",Cluster Scale up/down failed
+,"Cluster scale down failed.  Powered off Vm manually with customer consent, and entered the host in to maintenance mode with ensure accessibility mode for Broadcom investigation",Cluster Scale up/down failed
+,"Issue: Cx unable to scaleup the cluster
+Cause: AV64 nodes are not available in North Europe region.
+Fix: Posted in support channel, as per the comments from the support, nodes will e available by Monday 6/16 .",Cluster Scale up/down failed
+,"Issue : Cx unable to scale up Cluster-6 with additional 2 nodes ..
+
+Cause :   We are seeing a Control Plane Bug due to which Cx is unable to scale up using the Portal. Please ask Cx to use CLI for now ... Control team has raised a PR for this to fix the issue but they dont have ETA for now ..
+
+workaround :  https://learn.microsoft.com/en-us/cli/azure/vmware/cluster?view=azure-cli-latest#az-vmware-cluster-update",Cluster Scale up/down failed
+,"Issue: Saling up of Cluster-2 from 7 Nodes to 10 Nodes Add Host order got failed.
+
+Cause:   1 out of 3 Nodes which were trying to get added to cluster-2 had a Flag to it and the order failed initially as only 2 hosts were good which got added to cluster and the other 1 Failed to get add.
+
+Fix: Reprocess the failed order got successful as it got fulfilled by adding only 2 hosts and the conveyor has processed the different order for a single hosts add and eventually it also got fulfilled ... 
+
+So cx now have total 10 Hosts in Cluster-2",Cluster Scale up/down failed
+,"Issue: When the customer attempts to add an additional cluster in the AVS SDDC, the process fails.
+
+Mitigation: 
+>The cluster is in a failed state
+
+>We have an LSI with Conveyor Control Plane: Traditional and Fleet.
+
+Incident-649819746 Details - IcM
+
+>The network nodes move job is timing out during the task.
+
+>This appears to be a networking issue.
+
+>RA to AVS Core Networking Data Plane.
+
+>They reprocessed the order, and now the order is in a fulfilled state.",Cluster Scale up/down failed
+,"Issue: AVS additional Cluster creation failed
+Cause: Order timed out
+Fix: Reprocess the order",Cluster Scale up/down failed
+,"Delete cluster order was failed for the Cx.Deletion was failing initially due to 2 vsan inaccessible objects, Inaccessible objects on vsan were deleted and order was reprocessed.",Cluster Scale up/down failed
+,"Issue: Downscale timed out - cluster failed
+Cause:customer has a RAID 6 storage policy applied, which requires 6 hosts.
+Fix: After cx confirmation removed 3 hosts, instead of 4 hosts.",Cluster Scale up/down failed
+,"Issue: Scale up operation for cluster 2 failed. Unable to add additional hosts.
+
+Workaround:
+SDDC and Cluster-1 are in a fulfilled state, Cluster-2 is currently in a failed state.
+Azure VMware Solution / Bunker: The Bunker order failed due to a bad host, which has already been flagged.
+
+Azure VMware Solution / Conveyor Control Plane Traditional and Fleet team have reprocessed the order, and it is now marked as fulfilled.
+All components—SDDC, Cluster-1, and Cluster-2—are now in a fulfilled state.",Cluster Scale up/down failed
+,"The AVS SDDC and Cluster deployments initially failed due to insufficient ACI quota, but after the quota was increased and manual steps were taken, the new SDDC order was successfully fulfilled.",Cluster Scale up/down failed
+,vCenter health below threshold.. Resolution steps initiated.,vCenter health below threshold
+,Issue: vCenter health below threshold                                   Mitigation: vCenter was not accessible due to storgae/log at 100% and vpxd services are in stopped state. Restarted the services and cleared the log to get access to vCenter.. Resolution steps initiated.,vCenter health below threshold
+,Alert: Issue: vCenter health below threshold.. Fix: stopped and started the monitoring contianers which fixed the issue and got auto mitigated.. Please check logs and remediate.,vCenter health below threshold
+,Issue: vCenter health below threshold.. Fix: stopped and started the monitoring contianers which fixed the issue and got auto mitigated.. Resolution steps initiated.,vCenter health below threshold
+,"Mitigation: Issue: vCenter Health below Threshold                                    Mitigation: New SDDC deployment, Automitigated. - follow standard TSG.",vCenter health below threshold
+,Issue: vCenter health below threshold                                   Mitigation: vCenter was not accessible due to storgae/log at 100% and vpxd services are in stopped state. Restarted the services and cleared the log to get access to vCenter. observed on multiple hosts.,vCenter health below threshold
+,Mitigation: Issue: vCenter Health below Threshold                                    Mitigation: Stopped and Started the Monitoring Containers. - follow standard TSG.,vCenter health below threshold
+,"Incident detected: issue:vCenter health below threshold in the past 45 minutes
+automitigated.. Escalated to support.",vCenter health below threshold
+,"issue: vCenter health below threshold in the past 45
+minutes for SddcID
+cause: vpxd is in stopped state
+Mitigate: start the vpxd service. impacting services.",vCenter health below threshold
+,"Issue: vCenter Health below Threshold                                    Mitigation: New SDDC deployment, Automitigated.. Resolution steps initiated.",vCenter health below threshold
+,"Alert: Issue: vCenter below threshold. Work Around: SDDC/Cluster 1 is in fulfilled state and there are no recent orders. No triggered alarms in vCenter, Skyline health looks good.
+Services and VC certificates, DNS health looks good. After restarting the containers monitor status looks healthy.. Please check logs and remediate.",vCenter health below threshold
+,"Issue: vCenter health below threshold
+
+Cause : Its a New SDDC where the order was still ongoing.
+
+Fix :  Auto mitigated as the vcenter appliance was back healthy. impacting services.",vCenter health below threshold
+,"Alert: Issue: vCenter below threshold. Work Around: SDDC/Cluster 1 is in fulfilled state and there are no recent orders. No triggered alarms in vCenter, Skyline health looks good.
+Services and VC certificates, DNS health looks good. After restarting the containers monitor status looks healthy.. Please check logs and remediate.",vCenter health below threshold
+,"Issue: vCenter health below threshold
+
+Cause : Its a New SDDC where the order was still ongoing.
+
+Fix :  Auto mitigated as the vcenter appliance was back healthy.",vCenter health below threshold
+,"Issue: Issue:  vCenter health below threshold in the past 45 minutes
+Cause: tnt HealthCheck Container Logs are Timeout
+Mitigation: Stop and Start the Monitoring Containers
+.. Immediate action required.",vCenter health below threshold
+,"Mitigation: Issue: vCenter below threshold.                               Work Around:
+After restarting the containers monitor status looks healthy. - follow standard TSG.",vCenter health below threshold
+,"Issue: vCenter is not available and Cluster is in 'Updating' status.
+
+Mitigation:
+>> Found that both SDDC & Clusters are in fulfilled state.
+>> Found that multiple RSW upgrade orders got failed.
+>> we are able to access the vCenter and log in with Administrator and Cloud Admin.
+>> KMS looks healthy and Key providers are in connected state.
+>> Storage log/core/seat partition space are below the threshold.
+>> Everything looks good, and CSS confirms that Customer can be able to login vCenter.
+. impacting services.",Unable to access vCenter / vCenter down
+,"Incident detected: Issue: vCenter not responding. Mitigation: Added LDAP FQDNs to the /etc/hosts file, restarted services, and regained vCenter access.. Escalated to support.",Unable to access vCenter / vCenter down
+,"Issue: Issue: Vcenter inaccessible.
+Fix: Issue auto-resolved, Vcenter Vm migrated to other host by DRS.
+ when we checked, there was a faulty host, and auto host replacement triggered to replace the faulty host.. Immediate action required.",Unable to access vCenter / vCenter down
+,"Mitigation: Issue: Unable to reach Vcenter and NSX
+Cx need to advertise specific route and try accessing the mgmt appliances vCenter Server and NSX Manager. - follow standard TSG.",Unable to access vCenter / vCenter down
+,"Issue: Unable to access AVS vCenter.
+Cause: vmware-stsd service is in stopped state caused vCenter server inaccessible.
+Fix: Restarted the vmware-stsd service which made the vCenter accessible. observed on multiple hosts.",Unable to access vCenter / vCenter down
+,"Issue: vCenter is not available and Cluster is in 'Updating' status.
+
+Mitigation:
+>> Found that both SDDC & Clusters are in fulfilled state.
+>> Found that multiple RSW upgrade orders got failed.
+>> we are able to access the vCenter and log in with Administrator and Cloud Admin.
+>> KMS looks healthy and Key providers are in connected state.
+>> Storage log/core/seat partition space are below the threshold.
+>> Everything looks good, and CSS confirms that Customer can be able to login vCenter.
+. observed on multiple hosts.",Unable to access vCenter / vCenter down
+,"Alert: Issue: vCenter not responding. Mitigation: Added LDAP FQDNs to the /etc/hosts file, restarted services, and regained vCenter access.. Please check logs and remediate.",Unable to access vCenter / vCenter down
+,"""""""Issue:Cx unable to access the vCenter and AVS HCX.
+Cause: Broadcom, we identified the host esx15-r18 is repeatedly reporting high CPU usage
+Mitigation:Broadcom was able to re-register the vCenetr on different host which brought back the vCenter up and running""""""
+Mitigation:Currently there is no production Impact  for this IcM so as per the process we mitigate the IcM
+ 
+for above Query please craate new ICM. observed on multiple hosts.",Unable to access vCenter / vCenter down
+,"Issue: Unable to access AVS vCenter.
+Cause: vmware-stsd service is in stopped state caused vCenter server inaccessible.
+Fix: Restarted the vmware-stsd service which made the vCenter accessible. observed on multiple hosts.",Unable to access vCenter / vCenter down
+,Vcenter down. observed on multiple hosts.,Unable to access vCenter / vCenter down
+,"Incident detected: """"""Issue:Cx unable to access the vCenter and AVS HCX.
+Cause: Broadcom, we identified the host esx15-r18 is repeatedly reporting high CPU usage
+Mitigation:Broadcom was able to re-register the vCenetr on different host which brought back the vCenter up and running""""""
+Mitigation:Currently there is no production Impact  for this IcM so as per the process we mitigate the IcM
+ 
+for above Query please craate new ICM.. Escalated to support.",Unable to access vCenter / vCenter down
+,"""""""Issue:Cx unable to access the vCenter and AVS HCX.
+Cause: Broadcom, we identified the host esx15-r18 is repeatedly reporting high CPU usage
+Mitigation:Broadcom was able to re-register the vCenetr on different host which brought back the vCenter up and running""""""
+Mitigation:Currently there is no production Impact  for this IcM so as per the process we mitigate the IcM
+ 
+for above Query please craate new ICM. observed on multiple hosts.",Unable to access vCenter / vCenter down
+,"Issue :  vcenter was down
+
+Cause:  OnDemandUpgrade Running
+
+Fix:   OnDemandUpgrade order is successfull we able to access the vcenter. observed on multiple hosts.",Unable to access vCenter / vCenter down
+,"Issue: Unable to reach Vcenter and NSX
+Cx need to advertise specific route and try accessing the mgmt appliances vCenter Server and NSX Manager.. Resolution steps initiated.",Unable to access vCenter / vCenter down
+,Issue: vCenter is not accessible                                    Cause: SDDC is in tombstate so no further investigation is required.,Unable to access vCenter / vCenter down
+,Issue: Issue: vcenter is inaccessible.                                             cause:vpxd stopped.                                                                    Fix: started vpxd service.. Immediate action required.,Unable to access vCenter / vCenter down
+,Issue: Vcenter down.. Immediate action required.,Unable to access vCenter / vCenter down
+,"Issue: Issue:  vCenter is not reachable, Jetstream is not functioning hence DR not possible
+Cause: unknown, involved Broadcom.
+Mitigation:  During the ongoing investigation with Broadcom support, no changes were made from our end. The cx has confirmed that they are now able to access the vCenter, and access was available from our side throughout.
+Based on Broadcom’s recommendation, I have uploaded the vCenter logs and Edge VM logs to the Broadcom SR.
+.. Immediate action required.",Unable to access vCenter / vCenter down
+,"Issue: Unable to scale up hosts on Cluster-5 & Cluster-6
+Cause: Host validation failed due to incorrect username or password
+Workaround:
+
+SDDC and Clusters 1/2/4 are in a fulfilled state
+Clusters 5/6 were in a failed state due to add host order failure
+Verified updated KV password allows SSH access
+Restarted ACI container for host-validation to pick up new credentials
+Reprocessed orders via GA path by Weronika (Conveyor Control Plane team)
+Order ID: 3d77209c-fb85-4b605-d939bdefb421 → Fulfilled → Hosts added: esx44-r52, esx44-r62, esx44-r95
+Order ID: 97e70822-2464-4b76-b777-3847ef4a5237 → Fulfilled → Hosts added: esx38-r64, esx38-r72, esx38-r76.. Resolution steps initiated.",Cluster Scale up/down failed
+,"Issue: Downscale timed out - cluster failed
+Cause:customer has a RAID 6 storage policy applied, which requires 6 hosts.
+Fix: After cx confirmation removed 3 hosts, instead of 4 hosts. observed on multiple hosts.",Cluster Scale up/down failed
+,"Issue: Unable to scale up hosts on Cluster-5 & Cluster-6
+Cause: Host validation failed due to incorrect username or password
+Workaround:
+
+SDDC and Clusters 1/2/4 are in a fulfilled state
+Clusters 5/6 were in a failed state due to add host order failure
+Verified updated KV password allows SSH access
+Restarted ACI container for host-validation to pick up new credentials
+Reprocessed orders via GA path by Weronika (Conveyor Control Plane team)
+Order ID: 3d77209c-fb85-4b605-d939bdefb421 → Fulfilled → Hosts added: esx44-r52, esx44-r62, esx44-r95
+Order ID: 97e70822-2464-4b76-b777-3847ef4a5237 → Fulfilled → Hosts added: esx38-r64, esx38-r72, esx38-r76. observed on multiple hosts.",Cluster Scale up/down failed
+,"Issue: Cluster-2 scale up failed with error ""Cannot modify cluster 'Cluster-2'. Not found in vSphere.""
+
+Cause: customName feature flag was not added
+
+Mitigation:
+Confirmed SDDC and all the clusters are in fulfilled state
+Reached out to Conveyor Control Plane: Traditional and Fleet and they have Added customName feature flag
+Suggested cx to trigger add host order.
+Add Host order got triggered and is in ""Building"" State.",Cluster Scale up/down failed
+,"Incident detected: Issue: Cluster-2 scale up failed with error ""Cannot modify cluster 'Cluster-2'. Not found in vSphere.""
+
+Cause: customName feature flag was not added
+
+Mitigation:
+Confirmed SDDC and all the clusters are in fulfilled state
+Reached out to Conveyor Control Plane: Traditional and Fleet and they have Added customName feature flag
+Suggested cx to trigger add host order.
+Add Host order got triggered and is in ""Building"" State.. Escalated to support.",Cluster Scale up/down failed
+,"Incident detected: Issue: When the customer attempts to add an additional cluster in the AVS SDDC, the process fails.
+
+Mitigation:
+>The cluster is in a failed state
+
+>We have an LSI with Conveyor Control Plane: Traditional and Fleet.
+
+Incident-649819746 Details - IcM
+
+>The network nodes move job is timing out during the task.
+
+>This appears to be a networking issue.
+
+>RA to AVS Core Networking Data Plane.
+
+>They reprocessed the order, and now the order is in a fulfilled state.. Escalated to support.",Cluster Scale up/down failed
+,"Mitigation: Issue: Downscale timed out - cluster failed
+Cause:customer has a RAID 6 storage policy applied, which requires 6 hosts.
+Fix: After cx confirmation removed 3 hosts, instead of 4 hosts. - follow standard TSG.",Cluster Scale up/down failed
+,issue-Customer is unable to scale up the cluster. observed on multiple hosts.,Cluster Scale up/down failed
+,"Issue: Delete cluster order was failed for the Cx.Deletion was failing initially due to 2 vsan inaccessible objects, Inaccessible objects on vsan were deleted and order was reprocessed.. Immediate action required.",Cluster Scale up/down failed
+,"Incident detected: Issue: Saling up of Cluster-2 from 7 Nodes to 10 Nodes Add Host order got failed.
+
+Cause:   1 out of 3 Nodes which were trying to get added to cluster-2 had a Flag to it and the order failed initially as only 2 hosts were good which got added to cluster and the other 1 Failed to get add.
+
+Fix: Reprocess the failed order got successful as it got fulfilled by adding only 2 hosts and the conveyor has processed the different order for a single hosts add and eventually it also got fulfilled ...
+
+So cx now have total 10 Hosts in Cluster-2 .. Escalated to support.",Cluster Scale up/down failed
+,"Issue: AVS additional Cluster creation failed
+Cause: Order timed out
+Fix: Reprocess the order.. Resolution steps initiated.",Cluster Scale up/down failed
+,issue-Customer is unable to scale up the cluster. observed on multiple hosts.,Cluster Scale up/down failed
+,"Alert: Issue: Downscale timed out - cluster failed
+Cause:customer has a RAID 6 storage policy applied, which requires 6 hosts.
+Fix: After cx confirmation removed 3 hosts, instead of 4 hosts.. Please check logs and remediate.",Cluster Scale up/down failed
+,"The AVS SDDC and Cluster deployments initially failed due to insufficient ACI quota, but after the quota was increased and manual steps were taken, the new SDDC order was successfully fulfilled.",Cluster Scale up/down failed
+,"Issue: Cluster scale down failed.  Powered off Vm manually with customer consent, and entered the host in to maintenance mode with ensure accessibility mode for Broadcom investigation                .. Immediate action required.",Cluster Scale up/down failed
+,"Issue: Cluster-2 scale up failed with error ""Cannot modify cluster 'Cluster-2'. Not found in vSphere.""
+
+Cause: customName feature flag was not added
+
+Mitigation:
+Confirmed SDDC and all the clusters are in fulfilled state
+Reached out to Conveyor Control Plane: Traditional and Fleet and they have Added customName feature flag
+Suggested cx to trigger add host order.
+Add Host order got triggered and is in ""Building"" State. observed on multiple hosts.",Cluster Scale up/down failed
+,"Mitigation: Issue: Downscale timed out - cluster failed
+Cause:customer has a RAID 6 storage policy applied, which requires 6 hosts.
+Fix: After cx confirmation removed 3 hosts, instead of 4 hosts. - follow standard TSG.",Cluster Scale up/down failed
+,"Cluster scale down failed.  Powered off Vm manually with customer consent, and entered the host in to maintenance mode with ensure accessibility mode for Broadcom investigation                .. Resolution steps initiated.",Cluster Scale up/down failed
+,"Delete cluster order was failed for the Cx.Deletion was failing initially due to 2 vsan inaccessible objects, Inaccessible objects on vsan were deleted and order was reprocessed. impacting services.",Cluster Scale up/down failed
+,"Mitigation: Issue: Saling up of Cluster-2 from 7 Nodes to 10 Nodes Add Host order got failed.
+
+Cause:   1 out of 3 Nodes which were trying to get added to cluster-2 had a Flag to it and the order failed initially as only 2 hosts were good which got added to cluster and the other 1 Failed to get add.
+
+Fix: Reprocess the failed order got successful as it got fulfilled by adding only 2 hosts and the conveyor has processed the different order for a single hosts add and eventually it also got fulfilled ...
+
+So cx now have total 10 Hosts in Cluster-2 . - follow standard TSG.",Cluster Scale up/down failed
+,Incident detected: vsan network Misconfiguration issue.. Escalated to support.,vSAN Network Misconfiguration Issue
+,Issue: vsan network misconfiguration issue.. Immediate action required.,vSAN Network Misconfiguration Issue
+,vsan network Misconfiguration issue. impacting services.,vSAN Network Misconfiguration Issue
+,"Incident detected: Issue: Vsan network misconfiguration
+Cause:Cluster4 in failed state
+Fix:Automitigated after cluster came to building state.. Escalated to support.",vSAN Network Misconfiguration Issue
+,"Issue:vSAN Network Misconfiguration Issue
+Automitigated. impacting services.",vSAN Network Misconfiguration Issue
+,"Mitigation: Issue: Vsan network misconfiguration.
+Cause: CoreEsxiUpgrade order was in building state.
+Fix: Once upgrade order got fulfilled, ICM got auto mitigated
+. - follow standard TSG.",vSAN Network Misconfiguration Issue
+,Incident detected: vSAN Network misconfiguration issue.. Escalated to support.,vSAN Network Misconfiguration Issue
+,Issue: vSAN network misconfig issue.. Immediate action required.,vSAN Network Misconfiguration Issue
+,Incident detected: vsan network misconfiguration issue.. Escalated to support.,vSAN Network Misconfiguration Issue
+,vSAN network misconfiguration.,vSAN Network Misconfiguration Issue
+,"Incident detected: Issue: Vsan network misconfiguration
+Cause:Cluster4 in failed state
+Fix:Automitigated after cluster came to building state.. Escalated to support.",vSAN Network Misconfiguration Issue
+,Mitigation: vSAN network misconfig issue. - follow standard TSG.,vSAN Network Misconfiguration Issue
+,vsan network misconfiguration issue. observed on multiple hosts.,vSAN Network Misconfiguration Issue
+,vSAN network misconfiguration.,vSAN Network Misconfiguration Issue
+,"Incident detected: Issue: Vsan network misconfiguration
+Cause:Cluster4 in failed state
+Fix:Automitigated after cluster came to building state.. Escalated to support.",vSAN Network Misconfiguration Issue
+,Issue:VSAN misconfiguration issue.. Resolution steps initiated.,vSAN Network Misconfiguration Issue
+,"Issue:vSAN Network Misconfiguration Issue
+Automitigated.",vSAN Network Misconfiguration Issue
+,Issue: vSAN Network Misconfiguration issue. Mitigation: There are intermitent vSAN alerts on cluster-2. It got auto-mitigated.,vSAN Network Misconfiguration Issue
+,"Issue: Vsan network misconfiguration
+Cause:Cluster4 in failed state
+Fix:Automitigated after cluster came to building state. observed on multiple hosts.",vSAN Network Misconfiguration Issue
+,"Mitigation: Issue: Vsan network misconfiguration
+Cause:Cluster4 in failed state
+Fix:Automitigated after cluster came to building state. - follow standard TSG.",vSAN Network Misconfiguration Issue
+,vsan network Misconfiguration issue. observed on multiple hosts.,vSAN Network Misconfiguration Issue
+,"Issue: Vsan network misconfiguration
+Cause:Cluster4 in failed state
+Fix:Automitigated after cluster came to building state. observed on multiple hosts.",vSAN Network Misconfiguration Issue
+,"Issue:  Downscale timed out - cluster failed
+
+Mitigation: informed the CSS that due to vSAN storage issues  whether they will keep the rest of the hosts and only remove 3 hosts instead of 4.. Resolution steps initiated.",AVS Cluster in Failed State
+,"Issue : SDDC and Cluster failed state.
+cause:
+NEW SDDC order got failed.
+found an LSI : Incident-654176002 Details - IcM
+Reach out to LSI owner .
+vmnic1 (vmk1) for one of the host is unable to move from StandardSwitch to DVSwitch
+Mitigation step - Triggered ReplaceHost.
+
+Conclusion -
+ReplaceHost failed since NSX is not configured yet. Checked with Conveyor Control Plane team, there is no option to deprovision a host in traditional . We need to ask the customer to teardown the sddc and create a new one. impacting services.",AVS Cluster in Failed State
+,"Alert: issue: Downscale timed out - cluster failed
+Waiting for cx to change the storge policy. Once confirmed, kindly reprocess the remove host order.. Please check logs and remediate.",AVS Cluster in Failed State
+,Issue: Cluster is in failed state due to replace host order failed.. Immediate action required.,AVS Cluster in Failed State
+,Issue: Cluster 2 was in failed state and one of the hosts in Cluster-1 was down. .. Resolution steps initiated.,AVS Cluster in Failed State
+,"Issue: Multiple Clusters are in failed state
+Workaround: The incident involves multiple Azure VMware Solution clusters (Cluster-2, Cluster-3, Cluster-4, and Cluster-6) experiencing failures with host removal orders. Several attempts to remove hosts from these clusters have resulted in failed states, with some orders timing out or encountering errors during execution. The SDDC is reported as fulfilled, but the affected clusters remain in a failed state, and some hosts are still visible in vCenter despite completed orders. Additional complications include high vSAN utilization and elevated CPU usage in certain clusters, requiring further monitoring and customer notification.
+Host removal orders for several clusters are repeatedly failing, resulting in clusters remaining in a failed state.
+Worked with AVS Control core Control Plane for host removal order which was getting stuck at maintenance mode task.
+Had to modify the maint_mode.yml task, commented VM info to complete the host removal orders for Clusters-6,4,3,2.
+Order fulfillment was confirmed for clusters, aslo observe & asks CSS to inform CX, regarding the High VSAN usage on cluster-6 and High CPU usage on Cluster-2.
+Script changes were reverted and SDDC along with clusters are now in a fulfilled state.
+Hence mitigating the ICM. impacting services.",AVS Cluster in Failed State
+,"Issue: Cluster is in Failedstate.Mitigation steps:Found an LSI with  AVS Core Control Plane LLCP-RNCP.   Remove host order got failed with order timeout.
+Lsi owner reprocessed the order.
+host is out of vcenter.
+Remove host order got success.sddc and cluster is fulfilled state
+. observed on multiple hosts.",AVS Cluster in Failed State
+,"Issue: Downscale timed out - cluster failed
+Cause:customer has a RAID 6 storage policy applied, which requires 6 hosts.
+Fix: After cx confirmation removed 3 hosts, instead of 4 hosts. impacting services.",AVS Cluster in Failed State
+,"Alert: Issue:  Downscale timed out - cluster failed
+
+Mitigation: informed the CSS that due to vSAN storage issues  whether they will keep the rest of the hosts and only remove 3 hosts instead of 4.. Please check logs and remediate.",AVS Cluster in Failed State
+,"Issue: Issue : SDDC and Cluster failed state.
+cause:
+NEW SDDC order got failed.
+found an LSI : Incident-654176002 Details - IcM
+Reach out to LSI owner .
+vmnic1 (vmk1) for one of the host is unable to move from StandardSwitch to DVSwitch
+Mitigation step - Triggered ReplaceHost.
+
+Conclusion -
+ReplaceHost failed since NSX is not configured yet. Checked with Conveyor Control Plane team, there is no option to deprovision a host in traditional . We need to ask the customer to teardown the sddc and create a new one.. Immediate action required.",AVS Cluster in Failed State
+,"Incident detected: Issue: Hosts failing to deploy and cluster is in a failed state
+
+Cause:  There was an OOM issue with conveyor worker which likely contributed to the previous order failure when it was restarted
+
+Mitigation:  There was an OOM issue with conveyor worker which likely contributed to the previous order failure when it was restarted, but on reprocess it has proceeded further without issue.
+> Add host order got completed and 3 hosts added to the VC.. Escalated to support.",AVS Cluster in Failed State
+,Issue: Issue: Cluster 2 was in failed state and one of the hosts in Cluster-1 was down. .. Immediate action required.,AVS Cluster in Failed State
+,"Alert: Issue: Multiple Clusters are in failed state
+Workaround: The incident involves multiple Azure VMware Solution clusters (Cluster-2, Cluster-3, Cluster-4, and Cluster-6) experiencing failures with host removal orders. Several attempts to remove hosts from these clusters have resulted in failed states, with some orders timing out or encountering errors during execution. The SDDC is reported as fulfilled, but the affected clusters remain in a failed state, and some hosts are still visible in vCenter despite completed orders. Additional complications include high vSAN utilization and elevated CPU usage in certain clusters, requiring further monitoring and customer notification.
+Host removal orders for several clusters are repeatedly failing, resulting in clusters remaining in a failed state.
+Worked with AVS Control core Control Plane for host removal order which was getting stuck at maintenance mode task.
+Had to modify the maint_mode.yml task, commented VM info to complete the host removal orders for Clusters-6,4,3,2.
+Order fulfillment was confirmed for clusters, aslo observe & asks CSS to inform CX, regarding the High VSAN usage on cluster-6 and High CPU usage on Cluster-2.
+Script changes were reverted and SDDC along with clusters are now in a fulfilled state.
+Hence mitigating the ICM.. Please check logs and remediate.",AVS Cluster in Failed State
+,"Issue: Issue: Hosts failing to deploy and cluster is in a failed state
+
+Cause:  There was an OOM issue with conveyor worker which likely contributed to the previous order failure when it was restarted
+
+Mitigation:  There was an OOM issue with conveyor worker which likely contributed to the previous order failure when it was restarted, but on reprocess it has proceeded further without issue.
+> Add host order got completed and 3 hosts added to the VC.. Immediate action required.",AVS Cluster in Failed State
+,Issue: Issue: Cluster 2 was in failed state and one of the hosts in Cluster-1 was down. .. Immediate action required.,AVS Cluster in Failed State
+,"Issue: Issue: Hosts failing to deploy and cluster is in a failed state
+
+Cause:  There was an OOM issue with conveyor worker which likely contributed to the previous order failure when it was restarted
+
+Mitigation:  There was an OOM issue with conveyor worker which likely contributed to the previous order failure when it was restarted, but on reprocess it has proceeded further without issue.
+> Add host order got completed and 3 hosts added to the VC.. Immediate action required.",AVS Cluster in Failed State
+,"Issue: AVS Cluster creation failed.
+cause: Node move operation timed out, currently set timeout for node move operation is 1 hour and in this instance the job took more than hour resulting in timeout.
+fix: First 50 IPS from esxi mgmt network are pinged from each switch due to which the operation takes lot of time.
+ We need to send the correct allocated host to ip pairs and ping the same during node move job .",AVS Cluster in Failed State
+,"Issue: Cluster is in Failedstate.Mitigation steps:Found an LSI with  AVS Core Control Plane LLCP-RNCP.   Remove host order got failed with order timeout.
+Lsi owner reprocessed the order.
+host is out of vcenter.
+Remove host order got success.sddc and cluster is fulfilled state
+.",AVS Cluster in Failed State
+,"Mitigation: Issue:  Downscale timed out - cluster failed
+
+Mitigation: informed the CSS that due to vSAN storage issues  whether they will keep the rest of the hosts and only remove 3 hosts instead of 4. - follow standard TSG.",AVS Cluster in Failed State
+,"Issue : SDDC and Cluster failed state.
+cause:
+NEW SDDC order got failed.
+found an LSI : Incident-654176002 Details - IcM
+Reach out to LSI owner .
+vmnic1 (vmk1) for one of the host is unable to move from StandardSwitch to DVSwitch
+Mitigation step - Triggered ReplaceHost.
+
+Conclusion -
+ReplaceHost failed since NSX is not configured yet. Checked with Conveyor Control Plane team, there is no option to deprovision a host in traditional . We need to ask the customer to teardown the sddc and create a new one.. Resolution steps initiated.",AVS Cluster in Failed State
+,Issue: Issue: Cluster 2 was in failed state and one of the hosts in Cluster-1 was down. .. Immediate action required.,AVS Cluster in Failed State
+,"Alert: Issue: AVS Cluster creation failed.
+cause: Node move operation timed out, currently set timeout for node move operation is 1 hour and in this instance the job took more than hour resulting in timeout.
+fix: First 50 IPS from esxi mgmt network are pinged from each switch due to which the operation takes lot of time.
+ We need to send the correct allocated host to ip pairs and ping the same during node move job .. Please check logs and remediate.",AVS Cluster in Failed State
+,"Issue:SDDC in failed state
+Cause: Host needs replacement connected to faulty Siemon breakout cable esx06-r20.p04
+Mitigation:Replace the faulty host with New host.",SDDC in failed state
+,"Issue: Issue: SDDC  in failed state.
+Cause: Fleet SOC upgrade order failed.
+Fix: worked with customer to migrate the VM's that were not allowing host to enter into maintenance mode. reprocessed the order after customer migrated/powered off the Vm's.
+Order reprocessed successfully.
+@Fabio Galerani  SDDC is in fulfilled state now, so mitigating the ICM.. Immediate action required.",SDDC in failed state
+,"Mitigation: Issue : SDDC and Cluster are in Failed state.
+
+Cause :  VCSA upgrade failure
+
+Fix : It's a testing on Internal Cx ... so used GA to put the Cluster and SDDC to Fulfilled state... . - follow standard TSG.",SDDC in failed state
+,"Issue: Issue:AVS is in failed state
+Cause: KW Upgrade order failed.
+Workaround:
+The SDDC is currently in a failed state, while Cluster-1 is in a fulfilled state.
+The KW Upgrade order failed on May 9, 2025, at 7:33:21 PM.
+A force fulfilled was initiated via GA to update the SDDC and Cluster states, it auto triggers the incoming KW upgrade order
+the SDDC moved to an updating state, and Cluster-1 remained fulfilled.
+The KW Upgrade order was eventually fulfilled, the SDDC is in fulfilled state, Cluster-1 is in fulfilled state.
+.. Immediate action required.",SDDC in failed state
+,"Issue: New SDDC deployment is in failed state
+cause: New SDDC order deployment failures due to updated VMware.PowerCLI version package
+Fix: SDDC Compute Lifecycle has  applied manual mitigation and reprocess the order and the order got fulfilled. observed on multiple hosts.",SDDC in failed state
+,"Alert: Issue:SDDC in failed state
+Cause: Host needs replacement connected to faulty Siemon breakout cable esx06-r20.p04
+Mitigation:Replace the faulty host with New host.. Please check logs and remediate.",SDDC in failed state
+,"Issue: SDDC  in failed state.
+Cause: Fleet SOC upgrade order failed.
+Fix: worked with customer to migrate the VM's that were not allowing host to enter into maintenance mode. reprocessed the order after customer migrated/powered off the Vm's.
+Order reprocessed successfully.
+@Fabio Galerani  SDDC is in fulfilled state now, so mitigating the ICM.. Resolution steps initiated.",SDDC in failed state
+,Issue: SDDC is in failed state.                                         Cause: We identified KW upgrade order is in failed state.                                                                                               Work Around: Joined bridge with SDDC Compute life cycle requested for VC access to change IP to KMS FQDN and reprocessed the KW upgrade order which went to fulfilled state.,SDDC in failed state
+,"Alert: Issue: SDDC in failed state
+
+Cause:  Kwupgrade order in failed state
+
+Mitigation:
+SDDC was in failed state, due to Kwupgrade order was in failed state.
+Found one LSI with SDDC Compute Lifecycle, and the DRI reprocessed the order.
+once the order got fulfilled, SDDC status also changed to Fulfilled state.. Please check logs and remediate.",SDDC in failed state
+,"Issue:SDDC in failed state
+Cause: Host needs replacement connected to faulty Siemon breakout cable esx06-r20.p04
+Mitigation:Replace the faulty host with New host.. Resolution steps initiated.",SDDC in failed state
+,"Issue: Issue : SDDC and Cluster failed state.
+cause:
+NEW SDDC order got failed.
+found an LSI : Incident-654176002 Details - IcM
+Reach out to LSI owner .
+vmnic1 (vmk1) for one of the host is unable to move from StandardSwitch to DVSwitch
+Mitigation step - Triggered ReplaceHost.
+
+Conclusion -
+ReplaceHost failed since NSX is not configured yet. Checked with Conveyor Control Plane team, there is no option to deprovision a host in traditional . We need to ask the customer to teardown the sddc and create a new one.. Immediate action required.",SDDC in failed state
+,"Issue: SDDC is in Failed state
+Cause: Failed Due to KwUpgrade
+Mitigation: KwUpgrade got fulfilled. impacting services.",SDDC in failed state
+,Issue: SDDC is in failed state.                                         Cause: We identified KW upgrade order is in failed state.                                                                                               Work Around: Joined bridge with SDDC Compute life cycle requested for VC access to change IP to KMS FQDN and reprocessed the KW upgrade order which went to fulfilled state. observed on multiple hosts.,SDDC in failed state
+,"Issue:AVS is in failed state
+Cause: KW Upgrade order failed.
+Workaround:
+The SDDC is currently in a failed state, while Cluster-1 is in a fulfilled state.
+The KW Upgrade order failed on May 9, 2025, at 7:33:21 PM.
+A force fulfilled was initiated via GA to update the SDDC and Cluster states, it auto triggers the incoming KW upgrade order
+the SDDC moved to an updating state, and Cluster-1 remained fulfilled.
+The KW Upgrade order was eventually fulfilled, the SDDC is in fulfilled state, Cluster-1 is in fulfilled state.
+. impacting services.",SDDC in failed state
+,"Issue: SDDC in failed state
+
+Cause:  Kwupgrade order in failed state
+
+Mitigation:
+SDDC was in failed state, due to Kwupgrade order was in failed state.
+Found one LSI with SDDC Compute Lifecycle, and the DRI reprocessed the order.
+once the order got fulfilled, SDDC status also changed to Fulfilled state.",SDDC in failed state
+,"Issue: Sddc is in failed state.
+Mitigation:
+Initailly Addhost got failed.
+Found LSI with AVS Core Control Plane LLCP-RNCP team.
+Work done in LSI Incident-656343073 Details - IcM
+As per the LSI DRI, the Sddc and cluster status are set to fulfilled.
+Now both Sddc and cluster status are fulfilled.
+Suggested customer to try Addhost now.
+Kindly reopen the IcM if any further assistance needed from our end. observed on multiple hosts.",SDDC in failed state
+,"Issue: Issue: SDDC  in failed state.
+Cause: Fleet SOC upgrade order failed.
+Fix: worked with customer to migrate the VM's that were not allowing host to enter into maintenance mode. reprocessed the order after customer migrated/powered off the Vm's.
+Order reprocessed successfully.
+@Fabio Galerani  SDDC is in fulfilled state now, so mitigating the ICM.. Immediate action required.",SDDC in failed state
+,"Incident detected: Issue : SDDC and Cluster are in Failed state.
+
+Cause :  VCSA upgrade failure
+
+Fix : It's a testing on Internal Cx ... so used GA to put the Cluster and SDDC to Fulfilled state... .. Escalated to support.",SDDC in failed state
+,"Mitigation: Issue: Sddc is in failed state.
+Mitigation:
+Initailly Addhost got failed.
+Found LSI with AVS Core Control Plane LLCP-RNCP team.
+Work done in LSI Incident-656343073 Details - IcM
+As per the LSI DRI, the Sddc and cluster status are set to fulfilled.
+Now both Sddc and cluster status are fulfilled.
+Suggested customer to try Addhost now.
+Kindly reopen the IcM if any further assistance needed from our end. - follow standard TSG.",SDDC in failed state
+,"Alert: Issue : SDDC and Cluster failed state.
+cause:
+NEW SDDC order got failed.
+found an LSI : Incident-654176002 Details - IcM
+Reach out to LSI owner .
+vmnic1 (vmk1) for one of the host is unable to move from StandardSwitch to DVSwitch
+Mitigation step - Triggered ReplaceHost.
+
+Conclusion -
+ReplaceHost failed since NSX is not configured yet. Checked with Conveyor Control Plane team, there is no option to deprovision a host in traditional . We need to ask the customer to teardown the sddc and create a new one.. Please check logs and remediate.",SDDC in failed state
+,"Issue: SDDC  in failed state.
+Cause: Fleet SOC upgrade order failed.
+Fix: worked with customer to migrate the VM's that were not allowing host to enter into maintenance mode. reprocessed the order after customer migrated/powered off the Vm's.
+Order reprocessed successfully.
+@Fabio Galerani  SDDC is in fulfilled state now, so mitigating the ICM. observed on multiple hosts.",SDDC in failed state
+,Issue: SDDC is in failed state.                                         Cause: We identified KW upgrade order is in failed state.                                                                                               Work Around: Joined bridge with SDDC Compute life cycle requested for VC access to change IP to KMS FQDN and reprocessed the KW upgrade order which went to fulfilled state. impacting services.,SDDC in failed state
+,"Incident detected: Issue: SDDC  in failed state.
+Cause: Fleet SOC upgrade order failed.
+Fix: worked with customer to migrate the VM's that were not allowing host to enter into maintenance mode. reprocessed the order after customer migrated/powered off the Vm's.
+Order reprocessed successfully.
+@Fabio Galerani  SDDC is in fulfilled state now, so mitigating the ICM.. Escalated to support.",SDDC in failed state
+,Mitigation: vsan object health. - follow standard TSG.,vSAN Object Health Issue
+,"Issue: vSAN Object Health Issue.
+
+Cause: CoreESXIUpgrade order is in building state
+Workaround: Verified the vSAN objects health
+
+. observed on multiple hosts.",vSAN Object Health Issue
+,"Issue: vSan object health issue.
+Resolution: Auto mitigated.
+. impacting services.",vSAN Object Health Issue
+,Mitigation: Vsan health object LSI - auomitigated. - follow standard TSG.,vSAN Object Health Issue
+,"Alert: Issue:vSAN object health issue. Workaround:
+The SDDC is currently in a fulfilled state.
+Clusters 1, 2, 3, and 4 are in the updating state, while Cluster-5 is in a failed state due to an ESXi upgrade failure.
+We have identified a CRI associated with AVS MaintenanceOps.
+Update from Praneeth:
+Please don’t perform any activity on the below sddc until further notice. The upgrade team has performed many manual changes on this and any operation will jeopardise the environment.. Please check logs and remediate.",vSAN Object Health Issue
+,"Issue: vSAN Object Health Issue.                                      Work Around: Found SDDC is in fulfilled state, Cluster 2 is in failed state and Cluster 1, 3, 4, 5 are in updating state.
+We can see ESXI core upgrade got failed on Cluster 2.
+Since the Cx is Suncorp, upgrade team is performing manual changes on this SDDC. impacting services.",vSAN Object Health Issue
+,"Issue: Issue:vSAN object health issue. Workaround:
+The SDDC is currently in a fulfilled state.
+Clusters 1, 2, 3, and 4 are in the updating state, while Cluster-5 is in a failed state due to an ESXi upgrade failure.
+We have identified a CRI associated with AVS MaintenanceOps.
+Update from Praneeth:
+Please don’t perform any activity on the below sddc until further notice. The upgrade team has performed many manual changes on this and any operation will jeopardise the environment.. Immediate action required.",vSAN Object Health Issue
+,vsan object health.,vSAN Object Health Issue
+,Alert: vSAN Object Health Issue.. Please check logs and remediate.,vSAN Object Health Issue
+,"Issue: Issue: vSAN Object Health Issue.                                      Work Around: Found SDDC is in fulfilled state, Cluster 2 is in failed state and Cluster 1, 3, 4, 5 are in updating state.
+We can see ESXI core upgrade got failed on Cluster 2.
+Since the Cx is Suncorp, upgrade team is performing manual changes on this SDDC.. Immediate action required.",vSAN Object Health Issue
+,Alert: Vsan health object LSI - auomitigated.. Please check logs and remediate.,vSAN Object Health Issue
+,vSAN Object Health Issue. observed on multiple hosts.,vSAN Object Health Issue
+,"Incident detected: Issue: vSAN Object Health Issue.
+
+Cause: CoreESXIUpgrade order is in building state
+Workaround: Verified the vSAN objects health
+
+.. Escalated to support.",vSAN Object Health Issue
+,"Incident detected: Issue: vSAN Object Health Issue.
+
+Cause: Remove donor host initiated by AVS MaintenanceOps team, the order is fulfilled.
+Workaround: Verified the vSAN objects health
+.. Escalated to support.",vSAN Object Health Issue
+,"Issue :  vSAN Object Health Issue
+
+Cause : Host Removal Order failure
+
+Fix : Host Removal Order was successfull which fixed the LSI
+. impacting services.",vSAN Object Health Issue
+,Incident detected: vsan object health.. Escalated to support.,vSAN Object Health Issue
+,"Mitigation: Issue: vSan object health issue.
+Resolution: Auto mitigated.
+. - follow standard TSG.",vSAN Object Health Issue
+,"Issue: vSan object health issue.
+Resolution: Auto mitigated.
+. impacting services.",vSAN Object Health Issue
+,vsan object health. impacting services.,vSAN Object Health Issue
+,"Issue: vSAN Object Health Issue.                                      Work Around: Found SDDC is in fulfilled state, Cluster 2 is in failed state and Cluster 1, 3, 4, 5 are in updating state.
+We can see ESXI core upgrade got failed on Cluster 2.
+Since the Cx is Suncorp, upgrade team is performing manual changes on this SDDC.",vSAN Object Health Issue
+,Mitigation: vsan object health. - follow standard TSG.,vSAN Object Health Issue
+,Vsan health object LSI - auomitigated.. Resolution steps initiated.,vSAN Object Health Issue
+,"Issue: Issue: vSAN Object Health Issue.                                      Work Around: Found SDDC is in fulfilled state, Cluster 2 is in failed state and Cluster 1, 3, 4, 5 are in updating state.
+We can see ESXI core upgrade got failed on Cluster 2.
+Since the Cx is Suncorp, upgrade team is performing manual changes on this SDDC.. Immediate action required.",vSAN Object Health Issue
+,"Issue :  vSAN Object Health Issue
+
+Cause : Host Removal Order failure
+
+Fix : Host Removal Order was successfull which fixed the LSI
+. observed on multiple hosts.",vSAN Object Health Issue
+,"Alert: Issue:vSAN object health issue. Workaround:
+The SDDC is currently in a fulfilled state.
+Clusters 1, 2, 3, and 4 are in the updating state, while Cluster-5 is in a failed state due to an ESXi upgrade failure.
+We have identified a CRI associated with AVS MaintenanceOps.
+Update from Praneeth:
+Please don’t perform any activity on the below sddc until further notice. The upgrade team has performed many manual changes on this and any operation will jeopardise the environment.. Please check logs and remediate.",vSAN Object Health Issue
+,Mitigation: New SDDC Deployment order was in failed state. - follow standard TSG.,SDDC deployment order failed
+,sddc creation failure.. Resolution steps initiated.,SDDC deployment order failed
+,Incident detected: sddc creation failure.. Escalated to support.,SDDC deployment order failed
+,"Issue: issue: AVS Deployment Failed
+Cause: Order timed out error due to provisioning storage stuck at 27%.
+
+Fix: :Order failed due to outage on New SDDC deployments confirmed by SDDC Compute life cycle team and they have applied mitagation.
+>>Order pushed to the next steps and order got succeded.
+.. Immediate action required.",SDDC deployment order failed
+,"Issue: New SDDC Deployment failure
+fix: SDDC belongs to Internal customer as per the
+ process we will transfer IcM to LSI owning team . observed on multiple hosts.",SDDC deployment order failed
+,"Issue:- There is a AVS deployment got failed
+Mitigation:- After the troubleshooting with the multiple teams inform CSS that Cx need to teardown and redeply the SDDC again.. Resolution steps initiated.",SDDC deployment order failed
+,Mitigation: sddc creation failure. - follow standard TSG.,SDDC deployment order failed
+,"issue: AVS Deployment Failed
+Cause: Order timed out error due to provisioning storage stuck at 27%.
+
+Fix: :Order failed due to outage on New SDDC deployments confirmed by SDDC Compute life cycle team and they have applied mitagation.
+>>Order pushed to the next steps and order got succeded.
+. impacting services.",SDDC deployment order failed
+,"Incident detected: Issue: AVS - New SDDC Deployment  failed
+Cause: Having VIM version issue.
+Fix: SDDC Compute Lifcycle team executed the TSG - TSG: Mitigation for 'InternalVimService50.Wcf' Assembly Load Failure in VMware PowerCLI Jobs - Overview to fix the issue.. Escalated to support.",SDDC deployment order failed
+,Incident detected: New SDDC Deployment order was in failed state.. Escalated to support.,SDDC deployment order failed
+,New SDDC Deployment order was in failed state.. Resolution steps initiated.,SDDC deployment order failed
+,"Issue:- There is a AVS deployment got failed
+Mitigation:- After the troubleshooting with the multiple teams inform CSS that Cx need to teardown and redeply the SDDC again. impacting services.",SDDC deployment order failed
+,"Issue:- There is a AVS deployment got failed
+Mitigation:- After the troubleshooting with the multiple teams inform CSS that Cx need to teardown and redeply the SDDC again. impacting services.",SDDC deployment order failed
+,sddc creation failure. observed on multiple hosts.,SDDC deployment order failed
+,"The AVS SDDC and Cluster deployments initially failed due to insufficient ACI quota, but after the quota was increased and manual steps were taken, the new SDDC order was successfully fulfilled. observed on multiple hosts.",SDDC deployment order failed
+,"Issue:- There is a AVS deployment got failed
+Mitigation:- After the troubleshooting with the multiple teams inform CSS that Cx need to teardown and redeply the SDDC again.. Resolution steps initiated.",SDDC deployment order failed
+,"Incident detected: Issue: New SDDC Deployment failure
+fix: SDDC belongs to Internal customer as per the
+ process we will transfer IcM to LSI owning team .. Escalated to support.",SDDC deployment order failed
+,"Issue: AVS - New SDDC Deployment  failed
+Cause: Having VIM version issue.
+Fix: SDDC Compute Lifcycle team executed the TSG - TSG: Mitigation for 'InternalVimService50.Wcf' Assembly Load Failure in VMware PowerCLI Jobs - Overview to fix the issue. impacting services.",SDDC deployment order failed
+,Issue: New SDDC Deployment order was in failed state.. Immediate action required.,SDDC deployment order failed
+,"The AVS SDDC and Cluster deployments initially failed due to insufficient ACI quota, but after the quota was increased and manual steps were taken, the new SDDC order was successfully fulfilled.. Resolution steps initiated.",SDDC deployment order failed
+,"issue: AVS Deployment Failed
+Cause: Order timed out error due to provisioning storage stuck at 27%.
+
+Fix: :Order failed due to outage on New SDDC deployments confirmed by SDDC Compute life cycle team and they have applied mitagation.
+>>Order pushed to the next steps and order got succeded.
+.",SDDC deployment order failed
+,"Issue: Issue: AVS - New SDDC Deployment  failed
+Cause: Having VIM version issue.
+Fix: SDDC Compute Lifcycle team executed the TSG - TSG: Mitigation for 'InternalVimService50.Wcf' Assembly Load Failure in VMware PowerCLI Jobs - Overview to fix the issue.. Immediate action required.",SDDC deployment order failed
+,Mitigation: sddc creation failure. - follow standard TSG.,SDDC deployment order failed
+,"Alert: Issue: New SDDC Deployment failure
+fix: SDDC belongs to Internal customer as per the
+ process we will transfer IcM to LSI owning team .. Please check logs and remediate.",SDDC deployment order failed
+,"Issue: New SDDC Deployment failure
+fix: SDDC belongs to Internal customer as per the
+ process we will transfer IcM to LSI owning team .. Resolution steps initiated.",SDDC deployment order failed
+,sddc creation failure. observed on multiple hosts.,SDDC deployment order failed
+,"Issue: Issue: New SDDC Deployment failure
+fix: SDDC belongs to Internal customer as per the
+ process we will transfer IcM to LSI owning team .. Immediate action required.",SDDC deployment order failed
+,"Mitigation: Issue: New SDDC Deployment failure
+fix: SDDC belongs to Internal customer as per the
+ process we will transfer IcM to LSI owning team . - follow standard TSG.",SDDC deployment order failed

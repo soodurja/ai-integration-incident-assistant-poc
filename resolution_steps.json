@@ -1,0 +1,87 @@
+{
+  "Ramdisk (var) is full": {
+    "steps": [
+      "Check partition usage on the affected node (df -h) and identify largest directories under /var (du -h --max-depth=1 /var | sort -h).",
+      "Inspect /var/log for oversized or fast\u2011growing logs; rotate or remove old archives (logrotate or manual gzip+truncate).",
+      "Clear temporary caches: /var/tmp, core dumps, old bundles in /var/core, and stale screenshots if present.",
+      "Validate services writing to /var (journal, vpxd, stsd); reduce log verbosity if misconfigured.",
+      "If space was exhausted by support bundles, move or delete older bundles from /var/tmp and /var/core.",
+      "If the partition routinely fills, increase /var size or move high\u2011churn logs to another datastore; update retention policies.",
+      "Restart impacted services after cleanup (for VCSA: systemctl/vmon\u2011cli) and recheck health.",
+      "Create an alert to warn at 80\u201385% usage to prevent recurrence."
+    ]
+  },
+  "vCenter health below threshold": {
+    "steps": [
+      "Open vSphere Client \u2192 vCenter \u2192 Monitor \u2192 Health to confirm failing checks and collect recent alarms.",
+      "Verify all vCenter services are running (vmon-cli --status) and restart failed ones (e.g., vpxd, vmware-stsd).",
+      "Check storage partitions on the VCSA for pressure (/storage/log, /storage/db, /storage/core) and free space if needed.",
+      "Validate time sync (NTP) and certificate validity; fix clock skew and renew/replace expiring certs.",
+      "Review recent upgrades/patches and ensure DB schema and services completed post\u2011upgrade tasks.",
+      "Inspect vpxd.log and appliance syslogs for recurring errors; remediate root cause (DB, DNS, SSO, networking).",
+      "If multiple checks fail after upgrade, apply the latest vCenter patch or re\u2011run the health remediation scripts.",
+      "Confirm health returns above threshold and clear related alarms."
+    ]
+  },
+  "vSAN Network Misconfiguration Issue": {
+    "steps": [
+      "Verify each host has a dedicated vSAN vmkernel (vmk) with vSAN service enabled.",
+      "Check vmk IPs, subnet/VLANs, MTU/Jumbo frames and NIC teaming; ensure consistency across hosts.",
+      "Validate L2/L3 reachability between vSAN vmks (vmkping -I <vmk> <peer-ip> and with -d -s 8972 for jumbo).",
+      "Audit physical switch config (VLAN trunking, MTU, flow control, LACP if used) to match vDS/portgroup settings.",
+      "Ensure no mixed multicast/unicast modes and that IGMP snooping/querier is configured if required.",
+      "Fix any mismatch, then re-run vSAN Health \u2192 Network checks to confirm green.",
+      "Monitor resyncs after restoration and verify object compliance."
+    ]
+  },
+  "vSAN Object Health Issue": {
+    "steps": [
+      "Open vSAN Health \u2192 Object Health to list degraded/absent components and affected objects/VMs.",
+      "Check host/disk group status for failed or absent components; remediate failed disks/hosts first.",
+      "Validate cluster capacity and storage policies; ensure failuresToTolerate and stripe settings are achievable.",
+      "If triggered by maintenance, verify evacuation mode (Ensure Accessibility vs Full Data Migration) and complete resyncs.",
+      "Run object repair where applicable; watch resync operations to completion.",
+      "Investigate network/storage latency spikes; review congestion and outstanding IO in vSAN Performance.",
+      "After recovery, run a health retest and confirm all objects are compliant."
+    ]
+  },
+  "Unable to access vCenter / vCenter down": {
+    "steps": [
+      "Confirm VCSA/VC VM power state and host reachability; check management network and DNS resolution.",
+      "Check service status (vmon-cli --status); start or restart stopped core services (vmware-stsd, vpxd, wcp, cmsso).",
+      "Verify appliance partitions are not full (especially /storage/log and /storage/db); free space if required.",
+      "Validate SSO and certificate health; renew expired certs and confirm time sync (NTP).",
+      "Review reverse proxy/503 errors in logs; restart the appliance UI and web services if needed.",
+      "If failure followed an upgrade/patch, complete post\u2011upgrade steps or roll forward with the latest patch.",
+      "Once services are stable, confirm UI/API access and clear residual alarms."
+    ]
+  },
+  "Cluster Scale up/down failed": {
+    "steps": [
+      "Review the failed task\u2019s error details to identify the step (pre\u2011check, host add/remove, remediation).",
+      "Confirm host prerequisites: reachable management network, correct vDS/portgroups, DNS, NTP, and licensing.",
+      "Check cluster capacity, DRS/HA constraints, and vSAN storage policy compliance before scaling.",
+      "For scale\u2011down, ensure VMs are evacuated or DRS can migrate them; place the host in Maintenance Mode with the right evacuation choice.",
+      "Resolve blockers (lock files, incompatible firmware/driver, health checks) then retry the operation.",
+      "If automation failed but manual add/remove works, capture logs and align runbook with the manual sequence."
+    ]
+  },
+  "SDDC in failed state": {
+    "steps": [
+      "Check the SDDC workflow status in the provisioning portal and identify the failing stage.",
+      "If an order step failed, reprocess or restart the workflow (coordinate with LSI/owner if applicable).",
+      "Validate that required backend services and dependencies (networking, identity, subscriptions) are healthy.",
+      "Address specific errors (quota, capacity, API throttling), then re\u2011run the step.",
+      "After recovery, confirm SDDC transitions to Fulfilled state and run post\u2011validation checks."
+    ]
+  },
+  "SDDC deployment order failed": {
+    "steps": [
+      "Open the order details; capture the exact failure code and stage.",
+      "Correct data/parameter mismatches (region, SKU, capacity, CIDR conflicts, auth).",
+      "Re\u2011queue or reprocess the order; if automation fails, retry via the recommended manual path.",
+      "Verify downstream resource creation (clusters, networks, gateways) completed without errors.",
+      "Mark order Fulfilled and document remediation to prevent repeats."
+    ]
+  }
+}
